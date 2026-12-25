@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for ShufflePost (com.xetriva.shufflepost.app) by Xetriva. Learn how we handle privacy, zero-permission media selection, ads, and Google Play Billing." />
+  <meta name="theme-color" content="#070814" />
+  <title>Privacy Policy — ShufflePost</title>
+  <style>
+    /* ============================================================
+       ShufflePost — Aurora Glassmorphism Design System
+       Matches com.xetriva.shufflepost.app Color.kt palette
+       ============================================================ */
+    :root {
+      /* Dark Aurora Palette (Default) */
+      --bg-base: #070814;
+      --bg-deep: #0E1026;
+      --glass-surface: rgba(21, 24, 53, 0.58);
+      --glass-surface-strong: rgba(24, 28, 62, 0.78);
+      --glass-surface-soft: rgba(255, 255, 255, 0.055);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --glass-border-strong: rgba(255, 255, 255, 0.26);
+      --glass-highlight: rgba(255, 255, 255, 0.09);
+
+      --text-primary: #F7F8FF;
+      --text-secondary: #C5CAE8;
+      --text-muted: #98A0CB;
+
+      --coral: #FF5E4D;
+      --coral-dark: #FF3D6E;
+      --cyan: #00E5FF;
+      --violet: #8B5CF6;
+      --gold: #FFC233;
+      --green: #22D68A;
+      --red: #FF4D6D;
+
+      --shadow-glass: 0 18px 48px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.10);
+
+      --orb-1: rgba(255, 61, 110, 0.30);
+      --orb-2: rgba(0, 229, 255, 0.20);
+      --orb-3: rgba(139, 92, 246, 0.26);
+      --orb-4: rgba(255, 194, 51, 0.12);
+
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --radius-pill: 999px;
+
+      --max-w: 1180px;
+      --header-h: 72px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    html[data-theme="light"] {
+      --bg-base: #EEF1FB;
+      --bg-deep: #E4E9FA;
+      --glass-surface: rgba(255, 255, 255, 0.70);
+      --glass-surface-strong: rgba(255, 255, 255, 0.88);
+      --glass-surface-soft: rgba(18, 21, 48, 0.045);
+      --glass-border: rgba(255, 255, 255, 0.92);
+      --glass-border-strong: rgba(193, 200, 230, 0.95);
+      --glass-highlight: rgba(255, 255, 255, 0.95);
+
+      --text-primary: #121530;
+      --text-secondary: #343A60;
+      --text-muted: #52587F;
+
+      --coral: #E63E4F;
+      --coral-dark: #D6285A;
+      --cyan: #007D94;
+      --violet: #6D3CE6;
+      --gold: #B87600;
+      --green: #0F9D63;
+      --red: #D9264B;
+
+      --shadow-glass: 0 18px 46px rgba(32, 42, 92, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      --shadow-card: 0 10px 26px rgba(32, 42, 92, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+      --orb-1: rgba(255, 94, 77, 0.24);
+      --orb-2: rgba(0, 180, 216, 0.24);
+      --orb-3: rgba(139, 92, 246, 0.20);
+      --orb-4: rgba(255, 194, 51, 0.18);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 28px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.68;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    /* Ambient Aurora Mesh Background */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 14% 10%, var(--orb-1) 0%, transparent 46%),
+        radial-gradient(circle at 88% 18%, var(--orb-2) 0%, transparent 44%),
+        radial-gradient(circle at 72% 76%, var(--orb-3) 0%, transparent 50%),
+        radial-gradient(circle at 18% 82%, var(--orb-4) 0%, transparent 42%),
+        linear-gradient(180deg, var(--bg-base) 0%, var(--bg-deep) 50%, var(--bg-base) 100%);
+    }
+
+    .aurora-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.55;
+      pointer-events: none;
+      z-index: -1;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+
+    .aurora-orb.one {
+      width: 380px;
+      height: 380px;
+      top: -90px;
+      left: -80px;
+      background: var(--orb-1);
+    }
+
+    .aurora-orb.two {
+      width: 340px;
+      height: 340px;
+      top: 14%;
+      right: -100px;
+      background: var(--orb-2);
+      animation-delay: -6s;
+    }
+
+    .aurora-orb.three {
+      width: 420px;
+      height: 420px;
+      bottom: -120px;
+      left: 38%;
+      background: var(--orb-3);
+      animation-delay: -12s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(28px, 22px) scale(1.06); }
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--coral), var(--coral-dark), var(--violet), var(--cyan));
+      z-index: 120;
+      transition: width 0.08s linear;
+    }
+
+    /* Floating Glass Header */
+    .top-header {
+      position: sticky;
+      top: 12px;
+      z-index: 100;
+      max-width: var(--max-w);
+      margin: 12px auto 0;
+      padding: 0 18px;
+    }
+
+    .header-inner {
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 18px;
+      border-radius: var(--radius-lg);
+      background: var(--glass-surface-strong);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(255, 94, 77, 0.24), rgba(139, 92, 246, 0.24));
+      border: 1px solid rgba(255, 94, 77, 0.45);
+      box-shadow: 0 6px 18px rgba(255, 61, 110, 0.22);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .glass-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--glass-border);
+      background: var(--glass-surface-soft);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .glass-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--glass-border-strong);
+      background: var(--glass-highlight);
+    }
+
+    .glass-btn:active {
+      transform: translateY(0);
+    }
+
+    .glass-btn.primary {
+      background: linear-gradient(135deg, #FF5E4D, #FF2E7A, #7B4DFF);
+      border-color: rgba(255, 255, 255, 0.30);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(255, 46, 122, 0.28);
+    }
+
+    .glass-btn.primary:hover {
+      filter: brightness(1.06);
+    }
+
+    .icon-only {
+      width: 42px;
+      padding: 0;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    /* Glass Surface Utility */
+    .glass-card {
+      background: var(--glass-surface);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-xl);
+      backdrop-filter: blur(22px) saturate(155%);
+      -webkit-backdrop-filter: blur(22px) saturate(155%);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 40px 36px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      background:
+        linear-gradient(135deg, rgba(255, 94, 77, 0.12) 0%, rgba(139, 92, 246, 0.10) 50%, rgba(0, 229, 255, 0.10) 100%),
+        var(--glass-surface-strong);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+      pointer-events: none;
+    }
+
+    .hero-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-surface-soft);
+      color: var(--text-primary);
+    }
+
+    .pill.green {
+      border-color: rgba(34, 214, 138, 0.42);
+      background: rgba(34, 214, 138, 0.14);
+      color: var(--green);
+    }
+
+    .pill.cyan {
+      border-color: rgba(0, 229, 255, 0.40);
+      background: rgba(0, 229, 255, 0.13);
+      color: var(--cyan);
+    }
+
+    .pill.coral {
+      border-color: rgba(255, 94, 77, 0.42);
+      background: rgba(255, 94, 77, 0.14);
+      color: var(--coral);
+    }
+
+    .dot-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 0 rgba(34, 214, 138, 0.65);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 214, 138, 0.60); }
+      70% { box-shadow: 0 0 0 8px rgba(34, 214, 138, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 214, 138, 0); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.4vw, 3.15rem);
+      font-weight: 850;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin-bottom: 14px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(95deg, #FF5E4D 0%, #FF3D6E 35%, #8B5CF6 70%, #00E5FF 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--text-secondary);
+      max-width: 760px;
+      margin-bottom: 24px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+    }
+
+    .meta-tile {
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      background: var(--glass-surface-soft);
+      border: 1px solid var(--glass-border);
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .meta-value.mono {
+      font-family: var(--font-mono);
+      font-size: 0.80rem;
+    }
+
+    /* Highlights Bento Strip */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .highlight-card {
+      padding: 18px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--glass-border-strong);
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .icon-box.green { background: rgba(34, 214, 138, 0.16); color: var(--green); border: 1px solid rgba(34, 214, 138, 0.35); }
+    .icon-box.cyan { background: rgba(0, 229, 255, 0.16); color: var(--cyan); border: 1px solid rgba(0, 229, 255, 0.35); }
+    .icon-box.coral { background: rgba(255, 94, 77, 0.16); color: var(--coral); border: 1px solid rgba(255, 94, 77, 0.35); }
+    .icon-box.violet { background: rgba(139, 92, 246, 0.18); color: var(--violet); border: 1px solid rgba(139, 92, 246, 0.38); }
+    .icon-box.gold { background: rgba(255, 194, 51, 0.16); color: var(--gold); border: 1px solid rgba(255, 194, 51, 0.38); }
+
+    .highlight-card h3 {
+      font-size: 0.98rem;
+      font-weight: 750;
+      letter-spacing: -0.01em;
+    }
+
+    .highlight-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Mobile Jump Bar */
+    .mobile-toc {
+      display: none;
+      overflow-x: auto;
+      gap: 8px;
+      padding: 4px 2px 14px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+
+    .mobile-toc::-webkit-scrollbar { display: none; }
+
+    .mobile-toc a {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-surface);
+      border: 1px solid var(--glass-border);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.80rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .mobile-toc a.active {
+      background: linear-gradient(135deg, var(--coral), var(--violet));
+      border-color: rgba(255, 255, 255, 0.35);
+      color: #FFFFFF;
+    }
+
+    /* Content Layout: Sticky TOC + Policy Articles */
+    .layout {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: calc(var(--header-h) + 26px);
+      padding: 20px 14px;
+      border-radius: var(--radius-lg);
+    }
+
+    .sidebar-title {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      padding: 0 10px 12px;
+      border-bottom: 1px solid var(--glass-border);
+      margin-bottom: 10px;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc-list a {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 550;
+      color: var(--text-secondary);
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+    }
+
+    .toc-list a:hover {
+      background: var(--glass-surface-soft);
+      color: var(--text-primary);
+    }
+
+    .toc-list a.active {
+      background: linear-gradient(135deg, rgba(255, 94, 77, 0.18), rgba(139, 92, 246, 0.22));
+      border-color: rgba(255, 94, 77, 0.38);
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .toc-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--cyan);
+      min-width: 20px;
+      font-weight: 700;
+    }
+
+    .sidebar-footer {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--glass-border);
+      padding-inline: 8px;
+    }
+
+    .sidebar-footer p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    /* Policy Article Sections */
+    .policy-content {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .section-card {
+      padding: 28px 30px;
+      border-radius: var(--radius-xl);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 24px;
+      right: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      pointer-events: none;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .section-badge {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 2px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .section-card p {
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card h3 {
+      font-size: 1.02rem;
+      font-weight: 750;
+      color: var(--text-primary);
+      margin: 18px 0 8px;
+    }
+
+    .styled-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin: 12px 0;
+    }
+
+    .styled-list li {
+      position: relative;
+      padding-left: 24px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .styled-list li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--coral), var(--cyan));
+      box-shadow: 0 0 8px rgba(0, 229, 255, 0.45);
+    }
+
+    .styled-list.check li::before {
+      content: "✓";
+      left: 0;
+      top: 1px;
+      width: 17px;
+      height: 17px;
+      font-size: 0.70rem;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      color: #002419;
+      background: var(--green);
+      box-shadow: none;
+    }
+
+    .styled-list.cross li::before {
+      content: "✕";
+      left: 0;
+      top: 1px;
+      width: 17px;
+      height: 17px;
+      font-size: 0.65rem;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      color: #FFFFFF;
+      background: var(--coral-dark);
+      box-shadow: none;
+    }
+
+    /* Callout Banner */
+    .callout {
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      margin: 14px 0;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-surface-soft);
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .callout.green {
+      border-color: rgba(34, 214, 138, 0.35);
+      background: rgba(34, 214, 138, 0.09);
+    }
+
+    .callout.gold {
+      border-color: rgba(255, 194, 51, 0.38);
+      background: rgba(255, 194, 51, 0.09);
+    }
+
+    .callout.cyan {
+      border-color: rgba(0, 229, 255, 0.35);
+      background: rgba(0, 229, 255, 0.09);
+    }
+
+    .callout-icon {
+      font-size: 1.15rem;
+      line-height: 1.3;
+      flex-shrink: 0;
+    }
+
+    .callout-body {
+      font-size: 0.90rem;
+      color: var(--text-secondary);
+    }
+
+    .callout-body strong {
+      color: var(--text-primary);
+    }
+
+    /* Responsive Data Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--glass-border);
+      background: var(--glass-surface-soft);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+      min-width: 560px;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--glass-border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    th {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    td code {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 3px 7px;
+      border-radius: 7px;
+      background: rgba(0, 229, 255, 0.11);
+      color: var(--cyan);
+      border: 1px solid rgba(0, 229, 255, 0.22);
+      white-space: nowrap;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 0.74rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .status-chip.yes { background: rgba(34, 214, 138, 0.16); color: var(--green); border: 1px solid rgba(34, 214, 138, 0.35); }
+    .status-chip.no { background: rgba(255, 94, 77, 0.14); color: var(--coral); border: 1px solid rgba(255, 94, 77, 0.32); }
+
+    /* Two-column mini cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .mini-card {
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: var(--glass-surface-soft);
+      border: 1px solid var(--glass-border);
+    }
+
+    .mini-card .mini-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--coral);
+      margin-bottom: 4px;
+    }
+
+    .mini-card.popular {
+      border-color: rgba(255, 94, 77, 0.55);
+      background: linear-gradient(135deg, rgba(255, 94, 77, 0.12), rgba(139, 92, 246, 0.12));
+    }
+
+    .mini-card h4 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mini-card .price {
+      font-size: 1.25rem;
+      font-weight: 850;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .mini-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    /* External Policy Links Grid */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .ext-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 11px 14px;
+      border-radius: 13px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-surface-soft);
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 650;
+      transition: all 0.18s ease;
+    }
+
+    .ext-link:hover {
+      border-color: var(--cyan);
+      background: rgba(0, 229, 255, 0.10);
+      transform: translateY(-1px);
+    }
+
+    .ext-link span.arrow {
+      color: var(--cyan);
+      font-size: 0.92rem;
+    }
+
+    /* Contact Card */
+    .contact-box {
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.12), rgba(139, 92, 246, 0.14), rgba(255, 94, 77, 0.12));
+      border: 1px solid var(--glass-border-strong);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 14px;
+    }
+
+    .contact-info h3 {
+      margin: 0 0 4px;
+      font-size: 1.12rem;
+    }
+
+    .contact-info p {
+      margin: 0;
+      font-size: 0.90rem;
+      color: var(--text-secondary);
+    }
+
+    .email-link {
+      color: var(--cyan);
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+    .email-link:hover {
+      text-decoration: underline;
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Inline Links */
+    a.inline {
+      color: var(--cyan);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(0, 229, 255, 0.45);
+    }
+
+    a.inline:hover {
+      border-bottom-style: solid;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 32px;
+      padding: 24px 28px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer strong {
+      color: var(--text-primary);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #151835, #222756);
+      border: 1px solid rgba(34, 214, 138, 0.55);
+      color: #F7F8FF;
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        display: none;
+      }
+      .mobile-toc {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .top-header {
+        padding: 0 12px;
+      }
+      .header-inner {
+        height: 64px;
+        padding: 0 12px;
+      }
+      .btn-label-hide-sm {
+        display: none;
+      }
+      .container {
+        padding: 18px 12px 48px;
+      }
+      .hero {
+        padding: 26px 20px;
+      }
+      .section-card {
+        padding: 22px 18px;
+      }
+      .highlights-grid,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .contact-box {
+        padding: 18px;
+      }
+    }
+
+    /* Print / PDF Styles */
+    @media print {
+      .aurora-bg, .aurora-orb, .scroll-progress, .top-header, .sidebar, .mobile-toc, .toast, .contact-buttons {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+      }
+      .layout {
+        grid-template-columns: 1fr !important;
+      }
+      .glass-card, .hero, .section-card, .footer {
+        background: #FFFFFF !important;
+        border: 1px solid #DDDDDD !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        break-inside: avoid;
+      }
+      .gradient-text {
+        color: #111111 !important;
+        -webkit-text-fill-color: #111111 !important;
+      }
+      p, li, td, .meta-value, .callout-body {
+        color: #222222 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true"></div>
+  <div class="aurora-orb one" aria-hidden="true"></div>
+  <div class="aurora-orb two" aria-hidden="true"></div>
+  <div class="aurora-orb three" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Frosted Glass Header -->
+  <header class="top-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="ShufflePost Privacy Policy Home">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="color: var(--coral);">
+            <polyline points="16 3 21 3 21 8"></polyline>
+            <line x1="4" y1="20" x2="21" y2="3"></line>
+            <polyline points="21 16 21 21 16 21"></polyline>
+            <line x1="15" y1="15" x2="21" y2="21"></line>
+            <line x1="4" y1="4" x2="9" y2="9"></line>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ShufflePost</span>
+          <span class="brand-sub">Privacy Policy &amp; Data Safety</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <button class="glass-btn icon-only" id="themeToggle" type="button" title="Toggle Dark / Light Theme" aria-label="Toggle color theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button class="glass-btn" onclick="window.print()" type="button" title="Print or Save as PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="btn-label-hide-sm">Save PDF</span>
+        </button>
+
+        <a class="glass-btn primary" href="mailto:info@xetriva.com?subject=ShufflePost%20Privacy%20Inquiry">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span class="btn-label-hide-sm">Contact</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- Hero Card -->
+    <section class="glass-card hero">
+      <div class="hero-top-row">
+        <span class="pill green"><span class="dot-pulse"></span>Privacy-First On-Device Design</span>
+        <span class="pill cyan">Google Play Data Safety Ready</span>
+        <span class="pill coral">GDPR &amp; CCPA Friendly</span>
+      </div>
+
+      <h1>Your Photos Stay <span class="gradient-text">Yours.</span><br />Privacy Policy</h1>
+      <p class="hero-lead">
+        At <strong>Xetriva</strong>, we built <strong>ShufflePost</strong> to help you randomly pick photos and videos and share them across social platforms — without ever uploading your media, creating an account, or requesting invasive storage permissions. This Privacy Policy explains clearly what information is (and is not) processed when you use ShufflePost.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-tile">
+          <div class="meta-label">Application</div>
+          <div class="meta-value">ShufflePost (v2.0)</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Package ID</div>
+          <div class="meta-value mono">com.xetriva.shufflepost.app</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Developer</div>
+          <div class="meta-value">Xetriva</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Effective Date</div>
+          <div class="meta-value">December 25, 2026</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Contact Email</div>
+          <div class="meta-value"><a class="email-link" href="mailto:info@xetriva.com">info@xetriva.com</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- At-a-Glance Highlights Bento -->
+    <section class="highlights-grid" aria-label="Privacy highlights">
+      <div class="glass-card highlight-card">
+        <div class="icon-box green">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <polyline points="9 12 11 14 15 10"></polyline>
+          </svg>
+        </div>
+        <h3>Zero Media Uploads</h3>
+        <p>Photos and videos stay 100% on your device. ShufflePost never transmits your gallery files to our servers.</p>
+      </div>
+
+      <div class="glass-card highlight-card">
+        <div class="icon-box cyan">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+        </div>
+        <h3>Zero-Permission Picker</h3>
+        <p>Uses Android's official Photo Picker — no broad gallery, camera, microphone, contacts, or location access.</p>
+      </div>
+
+      <div class="glass-card highlight-card">
+        <div class="icon-box violet">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </div>
+        <h3>No Account Needed</h3>
+        <p>No sign-up, login, email, phone number, or personal profile required to use ShufflePost features.</p>
+      </div>
+
+      <div class="glass-card highlight-card">
+        <div class="icon-box gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+            <line x1="2" y1="10" x2="22" y2="10"></line>
+          </svg>
+        </div>
+        <h3>Secure Play Billing</h3>
+        <p>Ad-free subscriptions are processed exclusively by Google Play. We never see your card or payment details.</p>
+      </div>
+    </section>
+
+    <!-- Mobile Horizontal Jump Bar -->
+    <nav class="mobile-toc" id="mobileToc" aria-label="Quick section navigation">
+      <a href="#overview">Overview</a>
+      <a href="#not-collected">Not Collected</a>
+      <a href="#auto-collected">Data Collected</a>
+      <a href="#media">Photo Picker</a>
+      <a href="#permissions">Permissions</a>
+      <a href="#ads">Ads (AdMob)</a>
+      <a href="#billing">Subscriptions</a>
+      <a href="#sharing">Social Sharing</a>
+      <a href="#storage">Storage &amp; Security</a>
+      <a href="#children">Children</a>
+      <a href="#rights">GDPR / CCPA</a>
+      <a href="#choices">Your Choices</a>
+      <a href="#changes">Changes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Layout -->
+    <div class="layout">
+      <!-- Desktop Sticky Table of Contents -->
+      <aside class="glass-card sidebar" aria-label="Table of contents">
+        <div class="sidebar-title">Contents</div>
+        <ul class="toc-list" id="desktopToc">
+          <li><a href="#overview"><span class="toc-num">01</span>Introduction &amp; Scope</a></li>
+          <li><a href="#not-collected"><span class="toc-num">02</span>Data We Do Not Collect</a></li>
+          <li><a href="#auto-collected"><span class="toc-num">03</span>Data Collected by SDKs</a></li>
+          <li><a href="#media"><span class="toc-num">04</span>Media &amp; Photo Picker</a></li>
+          <li><a href="#permissions"><span class="toc-num">05</span>Permissions &amp; Queries</a></li>
+          <li><a href="#ads"><span class="toc-num">06</span>Advertising (AdMob)</a></li>
+          <li><a href="#billing"><span class="toc-num">07</span>In-App Subscriptions</a></li>
+          <li><a href="#sharing"><span class="toc-num">08</span>Third-Party Sharing</a></li>
+          <li><a href="#storage"><span class="toc-num">09</span>Storage, Retention &amp; Security</a></li>
+          <li><a href="#children"><span class="toc-num">10</span>Children's Privacy</a></li>
+          <li><a href="#rights"><span class="toc-num">11</span>International &amp; Legal Rights</a></li>
+          <li><a href="#choices"><span class="toc-num">12</span>Your Controls &amp; Opt-Out</a></li>
+          <li><a href="#changes"><span class="toc-num">13</span>Policy Updates</a></li>
+          <li><a href="#contact"><span class="toc-num">14</span>Contact Us</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <p>Questions about this policy?</p>
+          <a class="email-link" href="mailto:info@xetriva.com">info@xetriva.com</a>
+        </div>
+      </aside>
+
+      <!-- Policy Sections -->
+      <div class="policy-content">
+
+        <!-- 01 Introduction -->
+        <article class="glass-card section-card" id="overview">
+          <div class="section-head">
+            <div class="icon-box coral">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 01</span>
+              <h2>Introduction &amp; Scope</h2>
+            </div>
+          </div>
+          <p>
+            This Privacy Policy applies to the <strong>ShufflePost</strong> Android mobile application (package name <code>com.xetriva.shufflepost.app</code>), developed and operated by <strong>Xetriva</strong> ("we", "our", or "us").
+          </p>
+          <p>
+            ShufflePost lets users select photos and videos from their device gallery using Android's system Photo Picker, randomly pick a user-defined number of items, organize shuffle presets and share reminders, and export selected media to external social media applications.
+          </p>
+          <p>
+            By downloading, installing, or using ShufflePost, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with this policy, please discontinue use of the app and uninstall it from your device.
+          </p>
+        </article>
+
+        <!-- 02 What We Do NOT Collect -->
+        <article class="glass-card section-card" id="not-collected">
+          <div class="section-head">
+            <div class="icon-box green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 02</span>
+              <h2>Information We Do NOT Collect</h2>
+            </div>
+          </div>
+          <p>
+            ShufflePost does <strong>not</strong> operate a proprietary cloud backend or user database. We do not collect, sell, rent, or store any of the following on our servers:
+          </p>
+          <ul class="styled-list cross">
+            <li><strong>Personal Identity Data:</strong> No full name, email address, phone number, home address, or account credentials (unless you voluntarily email us at <a class="inline" href="mailto:info@xetriva.com">info@xetriva.com</a>).</li>
+            <li><strong>Photos, Videos &amp; Media Files:</strong> No images, video files, thumbnails, EXIF metadata, or file paths are ever uploaded to Xetriva.</li>
+            <li><strong>Captions, Presets &amp; Reminders:</strong> Any captions, saved shuffle presets, or share reminder entries you type inside the app stay strictly local on your device.</li>
+            <li><strong>Sensitive Permissions Data:</strong> No precise GPS location, microphone audio, camera feed, contacts list, SMS, call logs, calendar, or biometric data.</li>
+            <li><strong>Financial Credentials:</strong> No credit/debit card numbers, billing addresses, or bank account information.</li>
+          </ul>
+        </article>
+
+        <!-- 03 Data Collected Automatically -->
+        <article class="glass-card section-card" id="auto-collected">
+          <div class="section-head">
+            <div class="icon-box cyan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 03</span>
+              <h2>Information Collected Automatically by Third-Party SDKs</h2>
+            </div>
+          </div>
+          <p>
+            While Xetriva does not collect personal data directly, ShufflePost integrates two official Google SDKs to keep the app sustainable and offer optional ad-free subscriptions. These SDKs may automatically collect limited technical and diagnostic data in accordance with Google's privacy policies:
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Collected By</th>
+                  <th>Purpose</th>
+                  <th>Shared?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Advertising ID (AAID) &amp; Device IDs</strong></td>
+                  <td>Google Mobile Ads (AdMob)</td>
+                  <td>Serving ads, frequency capping, fraud prevention, and rewarded ad verification</td>
+                  <td><span class="status-chip yes">Via AdMob</span></td>
+                </tr>
+                <tr>
+                  <td><strong>IP Address (Approximate Location)</strong></td>
+                  <td>Google Mobile Ads (AdMob)</td>
+                  <td>Geo-relevant ads, legal/consent compliance, and security</td>
+                  <td><span class="status-chip yes">Via AdMob</span></td>
+                </tr>
+                <tr>
+                  <td><strong>App Interactions &amp; Ad Events</strong></td>
+                  <td>Google Mobile Ads (AdMob)</td>
+                  <td>Ad impressions, clicks, completion of rewarded video ads, performance measurement</td>
+                  <td><span class="status-chip yes">Via AdMob</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Diagnostics &amp; Crash Data</strong></td>
+                  <td>Google Play Services / AdMob</td>
+                  <td>Stability, loading latency, and SDK reliability</td>
+                  <td><span class="status-chip yes">Via Google</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Purchase &amp; Subscription Tokens</strong></td>
+                  <td>Google Play Billing</td>
+                  <td>Validating active ad-free subscriptions and restoring purchases</td>
+                  <td><span class="status-chip no">Play Only</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout cyan">
+            <span class="callout-icon">ℹ️</span>
+            <div class="callout-body">
+              <strong>Data Safety Note:</strong> All network communication performed by Google Mobile Ads and Google Play Billing is encrypted in transit using industry-standard TLS/HTTPS protocols.
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 Media & Android Photo Picker -->
+        <article class="glass-card section-card" id="media">
+          <div class="section-head">
+            <div class="icon-box violet">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 04</span>
+              <h2>Android Photo Picker &amp; On-Device Media Processing</h2>
+            </div>
+          </div>
+          <p>
+            ShufflePost uses Android's privacy-preserving system <strong>Photo Picker</strong> (<code>ActivityResultContracts.PickMultipleVisualMedia</code>, with Google Play Services backported support for older Android versions).
+          </p>
+          <ul class="styled-list check">
+            <li>You manually choose which exact photos and videos ShufflePost is allowed to access for your current shuffle session.</li>
+            <li>The app cannot browse or scan the rest of your photo library, downloads, or device storage.</li>
+            <li>Random selection, "No Repeat" tracking, pinning, filtering (Photos / Videos / All), and preview thumbnail rendering (via Coil) happen <strong>100% locally in memory on your device</strong>.</li>
+            <li>Temporary content URI grants are revoked automatically by Android when you close the session or clear the media pool.</li>
+          </ul>
+        </article>
+
+        <!-- 05 Permissions & Package Visibility -->
+        <article class="glass-card section-card" id="permissions">
+          <div class="section-head">
+            <div class="icon-box cyan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 05</span>
+              <h2>App Permissions &amp; Package Visibility Explained</h2>
+            </div>
+          </div>
+          <p>
+            We follow the principle of <strong>least privilege</strong>. ShufflePost requests only two standard, install-time Android permissions and <strong>zero</strong> dangerous runtime permissions:
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Permission / Declaration</th>
+                  <th>Type</th>
+                  <th>Why ShufflePost Needs It</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>INTERNET</code></td>
+                  <td>Normal (Install-time)</td>
+                  <td>Required by Google Mobile Ads (AdMob) to load ads and by Google Play Billing to validate subscriptions.</td>
+                </tr>
+                <tr>
+                  <td><code>ACCESS_NETWORK_STATE</code></td>
+                  <td>Normal (Install-time)</td>
+                  <td>Allows the app and AdMob SDK to check if a network connection is available before making ad/billing requests.</td>
+                </tr>
+                <tr>
+                  <td><code>&lt;queries&gt;</code> (Social Apps &amp; <code>ACTION_SEND</code>)</td>
+                  <td>Visibility Filter</td>
+                  <td>Detects which supported social apps (Instagram, Threads, WhatsApp, Facebook, X/Twitter, TikTok, Telegram, Snapchat, LinkedIn) and image/video share targets are installed solely so you can share directly with one tap. This list is never uploaded.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout green">
+            <span class="callout-icon">✅</span>
+            <div class="callout-body">
+              <strong>No Storage Permissions:</strong> ShufflePost does <em>not</em> declare <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or <code>READ_MEDIA_VIDEO</code>.
+            </div>
+          </div>
+        </article>
+
+        <!-- 06 Advertising (AdMob) -->
+        <article class="glass-card section-card" id="ads">
+          <div class="section-head">
+            <div class="icon-box gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 06</span>
+              <h2>Advertising (Google AdMob)</h2>
+            </div>
+          </div>
+          <p>
+            To offer ShufflePost free of charge, the app displays ads provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). The ad formats integrated in the app are:
+          </p>
+          <ul class="styled-list">
+            <li><strong>App Open Ads:</strong> Shown occasionally when launching or returning to the app.</li>
+            <li><strong>Banner Ads:</strong> Compact banner displayed near the bottom navigation bar.</li>
+            <li><strong>Interstitial Ads:</strong> Shown periodically between shuffle actions (unless suppressed by rewards or subscription).</li>
+            <li><strong>Rewarded Video Ads (Optional):</strong> Available in Settings — watching a full rewarded ad grants <strong>+5 ad-free shuffles</strong> stored locally in your balance.</li>
+          </ul>
+          <p>
+            Depending on your device settings, location, and applicable consent choices, AdMob may serve personalized or non-personalized ads using cookies, mobile advertising identifiers (such as Android's AAID), or similar technologies. Active Monthly or Yearly ad-free subscribers do not see advertisements.
+          </p>
+          <p>
+            Learn more about how Google handles advertising data:
+            <a class="inline" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies</a> &bull;
+            <a class="inline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Partner App Data</a>
+          </p>
+        </article>
+
+        <!-- 07 In-App Subscriptions & Google Play Billing -->
+        <article class="glass-card section-card" id="billing">
+          <div class="section-head">
+            <div class="icon-box coral">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 07</span>
+              <h2>In-App Subscriptions &amp; Google Play Billing</h2>
+            </div>
+          </div>
+          <p>
+            ShufflePost offers optional ad-removal subscriptions powered by <strong>Google Play Billing Library (v9.1.0)</strong>:
+          </p>
+
+          <div class="grid-2">
+            <div class="mini-card">
+              <div class="mini-tag">Flexible Monthly</div>
+              <h4>Monthly Ad-Free</h4>
+              <div class="price">$0.49 / mo*</div>
+              <p>Product ID: <code>shufflepost_ad_free_monthly</code>. Removes App Open, Banner, and Interstitial ads.</p>
+            </div>
+            <div class="mini-card popular">
+              <div class="mini-tag">Best Value &bull; Save 15%</div>
+              <h4>Yearly Ad-Free</h4>
+              <div class="price">$4.99 / yr*</div>
+              <p>Product ID: <code>shufflepost_ad_free_yearly</code>. Equivalent to ~$0.42/mo billed annually.</p>
+            </div>
+          </div>
+
+          <p style="font-size: 0.82rem; color: var(--text-muted);">
+            *Displayed prices are USD reference rates; actual local pricing and applicable taxes are shown dynamically by Google Play at checkout.
+          </p>
+
+          <ul class="styled-list">
+            <li><strong>Payment Processing:</strong> All billing transactions are handled directly by Google Play. Xetriva does not collect, access, or store your payment method details.</li>
+            <li><strong>Auto-Renewal &amp; Cancellation:</strong> Subscriptions automatically renew unless canceled in <em>Google Play Store → Payments &amp; subscriptions → Subscriptions</em> before the end of the current billing period.</li>
+            <li><strong>Restore Purchases:</strong> You can restore an active subscription on a reinstalled app or new Android device using the <em>Restore</em> button in Settings while signed into the same Google account.</li>
+            <li><strong>Refunds:</strong> Refund requests are governed by Google Play's standard refund policies.</li>
+          </ul>
+        </article>
+
+        <!-- 08 Third-Party Social Sharing -->
+        <article class="glass-card section-card" id="sharing">
+          <div class="section-head">
+            <div class="icon-box cyan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 08</span>
+              <h2>Third-Party Social Media Sharing &amp; External Policies</h2>
+            </div>
+          </div>
+          <p>
+            When you tap a share button in ShufflePost (via direct platform buttons, the multi-platform posting queue, or the Android System Share Sheet), your device hands off the selected media and optional caption directly to the external app you chose using standard Android Intents (<code>ACTION_SEND</code> / <code>ACTION_SEND_MULTIPLE</code>).
+          </p>
+          <p>
+            Once your media leaves ShufflePost and enters a third-party app, that platform's own privacy policy and terms govern how they collect, store, and display your content. We recommend reviewing the privacy policies of any services you use:
+          </p>
+
+          <div class="links-grid">
+            <a class="ext-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google &amp; Play Services <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener noreferrer">Instagram &amp; Threads <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">WhatsApp <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Facebook <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://x.com/en/privacy" target="_blank" rel="noopener noreferrer">X / Twitter <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">TikTok <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://telegram.org/privacy" target="_blank" rel="noopener noreferrer">Telegram <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://values.snap.com/privacy/privacy-policy" target="_blank" rel="noopener noreferrer">Snapchat <span class="arrow">↗</span></a>
+            <a class="ext-link" href="https://www.linkedin.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow">↗</span></a>
+          </div>
+        </article>
+
+        <!-- 09 Storage, Retention & Security -->
+        <article class="glass-card section-card" id="storage">
+          <div class="section-head">
+            <div class="icon-box violet">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 09</span>
+              <h2>Data Storage, Retention &amp; Security</h2>
+            </div>
+          </div>
+          <h3>Local On-Device Storage</h3>
+          <p>
+            ShufflePost uses Android's <strong>Jetpack DataStore Preferences</strong> (<code>shufflepost_prefs</code>) strictly on your device to save:
+          </p>
+          <ul class="styled-list">
+            <li>Subscription entitlement flags (<code>ad_free_monthly</code>, <code>ad_free_yearly</code>) synced from Google Play.</li>
+            <li>Rewarded ad-free shuffle balance (<code>ad_free_shuffles_remaining</code>) and total rewards claimed (<code>total_rewards_earned</code>).</li>
+          </ul>
+          <p>
+            Your active media pool, shuffle history batches, saved shuffle presets, captions, and share reminders remain strictly in local device memory and are not synchronized to any external cloud owned by Xetriva.
+          </p>
+
+          <h3>Data Retention &amp; Deletion</h3>
+          <p>
+            Because we do not store personal data on our servers, you have full instant control over deletion: clearing the app's storage in <em>Android Settings → Apps → ShufflePost → Storage → Clear data</em> or uninstalling the app permanently removes all local preferences and balances stored by ShufflePost. (Active Google Play subscriptions remain tied to your Google account and can be restored anytime.)
+          </p>
+
+          <h3>Security Safeguards</h3>
+          <p>
+            We protect your privacy by minimizing data collection at the architectural level (zero storage permissions, local processing, no third-party analytics trackers or user accounts) and relying exclusively on Google's official, TLS-encrypted SDKs for ads and billing. Standard Android Auto Backup rules apply as configured by the OS for app preferences.
+          </p>
+        </article>
+
+        <!-- 10 Children's Privacy -->
+        <article class="glass-card section-card" id="children">
+          <div class="section-head">
+            <div class="icon-box gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 10</span>
+              <h2>Children's Privacy (COPPA)</h2>
+            </div>
+          </div>
+          <p>
+            ShufflePost is intended for a general audience and is <strong>not directed to children under the age of 13</strong> (or under 16 in the European Economic Area). We do not knowingly collect personally identifiable information from children.
+          </p>
+          <p>
+            If you are a parent or guardian and believe that your child has provided us with personal information (for instance, via email), please contact us immediately at <a class="inline" href="mailto:info@xetriva.com">info@xetriva.com</a> so we can promptly delete it.
+          </p>
+        </article>
+
+        <!-- 11 International Transfers & Legal Rights (GDPR / CCPA) -->
+        <article class="glass-card section-card" id="rights">
+          <div class="section-head">
+            <div class="icon-box green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 11</span>
+              <h2>International Transfers &amp; Your Legal Rights (GDPR / UK GDPR / CCPA)</h2>
+            </div>
+          </div>
+          <p>
+            Although Xetriva does not store personal user data on remote servers, Google Mobile Ads and Google Play may process limited technical data on servers located outside your country (including the United States) subject to Google's standard contractual safeguards and privacy frameworks.
+          </p>
+
+          <h3>EEA &amp; UK Residents (GDPR / UK GDPR)</h3>
+          <p>
+            Under the GDPR, you have the right to access, rectify, erase, restrict, or object to processing of your personal data, the right to data portability, and the right to withdraw consent where applicable. Because ShufflePost processes user media strictly on-device, we do not hold copies of your files or profiles; for ad consent or advertising ID controls, please use your Android device privacy settings or contact us.
+          </p>
+
+          <h3>California Residents (CCPA / CPRA)</h3>
+          <p>
+            Xetriva does <strong>not</strong> sell your personal information for monetary consideration. You have the right to know what categories of data are processed, request deletion, opt out of personalized advertising / cross-context behavioral ad sharing via your device's ad settings, and not be discriminated against for exercising your privacy rights.
+          </p>
+
+          <p>
+            To submit any privacy request regarding data you may have shared directly with Xetriva (such as support emails), write to <a class="inline" href="mailto:info@xetriva.com">info@xetriva.com</a>. We aim to respond within 30 days.
+          </p>
+        </article>
+
+        <!-- 12 Your Choices & Controls -->
+        <article class="glass-card section-card" id="choices">
+          <div class="section-head">
+            <div class="icon-box cyan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 12</span>
+              <h2>Your Privacy Choices &amp; Controls</h2>
+            </div>
+          </div>
+          <ul class="styled-list check">
+            <li><strong>Reset or Delete Advertising ID:</strong> Go to <em>Android Settings → Privacy (or Google) → Ads → Reset advertising ID / Delete advertising ID</em>.</li>
+            <li><strong>Manage Google Ad Personalization:</strong> Visit <a class="inline" href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a> to control personalized ads.</li>
+            <li><strong>Remove Ads Completely:</strong> Subscribe to Monthly or Yearly Ad-Free inside the app's Settings tab, or claim +5 ad-free shuffles via optional rewarded ads.</li>
+            <li><strong>Clear Local App Data:</strong> Use the in-app <em>Clear</em> button to empty the media pool, or clear app storage / uninstall to erase all local preferences.</li>
+            <li><strong>Manage Subscriptions:</strong> Cancel or modify subscriptions anytime via Google Play Store.</li>
+          </ul>
+        </article>
+
+        <!-- 13 Changes to This Policy -->
+        <article class="glass-card section-card" id="changes">
+          <div class="section-head">
+            <div class="icon-box coral">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 13</span>
+              <h2>Changes to This Privacy Policy</h2>
+            </div>
+          </div>
+          <p>
+            We may update this Privacy Policy from time to time to reflect app updates, new features, SDK upgrades, or legal requirements. Whenever we make changes, we will update the <strong>Effective Date</strong> at the top of this page.
+          </p>
+          <p>
+            We encourage you to review this Privacy Policy periodically. Continued use of ShufflePost after any revised policy is posted constitutes your acceptance of the updated terms.
+          </p>
+        </article>
+
+        <!-- 14 Contact Us -->
+        <article class="glass-card section-card" id="contact">
+          <div class="section-head">
+            <div class="icon-box green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div>
+              <span class="section-badge">SECTION 14</span>
+              <h2>Contact Us</h2>
+            </div>
+          </div>
+          <p>
+            If you have any questions, suggestions, concerns, or privacy requests regarding <strong>ShufflePost</strong> or this Privacy Policy, please reach out to our team directly:
+          </p>
+
+          <div class="contact-box">
+            <div class="contact-info">
+              <h3>Xetriva &mdash; Privacy &amp; Support</h3>
+              <p>App: <strong>ShufflePost</strong> (<code>com.xetriva.shufflepost.app</code>)</p>
+              <p>Email: <a class="email-link" href="mailto:info@xetriva.com">info@xetriva.com</a></p>
+            </div>
+            <div class="contact-buttons">
+              <button class="glass-btn" type="button" id="copyEmailBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy Email
+              </button>
+              <a class="glass-btn primary" href="mailto:info@xetriva.com?subject=ShufflePost%20Privacy%20Policy%20Inquiry">
+                Send Email
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="glass-card footer">
+      <div>
+        &copy; 2026 <strong>Xetriva</strong>. All rights reserved. &bull; ShufflePost (<code>com.xetriva.shufflepost.app</code>)
+      </div>
+      <div>
+        Last Updated: <strong>December 25, 2026</strong> &bull; <a class="email-link" href="mailto:info@xetriva.com">info@xetriva.com</a>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied: info@xetriva.com</div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const scrollProgress = document.getElementById("scrollProgress");
+      const copyBtn = document.getElementById("copyEmailBtn");
+      const toast = document.getElementById("toast");
+
+      const sunSvg =
+        '<circle cx="12" cy="12" r="5"></circle>' +
+        '<line x1="12" y1="1" x2="12" y2="3"></line>' +
+        '<line x1="12" y1="21" x2="12" y2="23"></line>' +
+        '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>' +
+        '<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>' +
+        '<line x1="1" y1="12" x2="3" y2="12"></line>' +
+        '<line x1="21" y1="12" x2="23" y2="12"></line>' +
+        '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>' +
+        '<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+
+      const moonSvg =
+        '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        themeIcon.innerHTML = theme === "dark" ? sunSvg : moonSvg;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#070814" : "#EEF1FB");
+        try {
+          localStorage.setItem("shufflepost_doc_theme", theme);
+        } catch (e) {}
+      }
+
+      try {
+        const saved = localStorage.getItem("shufflepost_doc_theme");
+        if (saved === "light" || saved === "dark") {
+          applyTheme(saved);
+        }
+      } catch (e) {}
+
+      themeToggle.addEventListener("click", function () {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+      });
+
+      // Reading progress indicator
+      function updateProgress() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        scrollProgress.style.width = pct + "%";
+      }
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+
+      // Active TOC link highlighting
+      const sections = Array.from(document.querySelectorAll(".section-card[id]"));
+      const navLinks = Array.from(document.querySelectorAll("#desktopToc a, #mobileToc a"));
+
+      function setActiveLink(id) {
+        navLinks.forEach(function (link) {
+          const isMatch = link.getAttribute("href") === "#" + id;
+          link.classList.toggle("active", isMatch);
+        });
+      }
+
+      if ("IntersectionObserver" in window && sections.length) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            const visible = entries
+              .filter(function (entry) { return entry.isIntersecting; })
+              .sort(function (a, b) { return b.intersectionRatio - a.intersectionRatio; });
+            if (visible.length) {
+              setActiveLink(visible[0].target.id);
+            }
+          },
+          { rootMargin: "-20% 0px -65% 0px", threshold: [0.05, 0.2, 0.5] }
+        );
+        sections.forEach(function (sec) { observer.observe(sec); });
+      }
+      setActiveLink("overview");
+
+      // Copy email button + toast
+      let toastTimer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2600);
+      }
+
+      copyBtn.addEventListener("click", function () {
+        const email = "info@xetriva.com";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(
+            function () { showToast("Email copied: " + email); },
+            function () { fallbackCopy(email); }
+          );
+        } else {
+          fallbackCopy(email);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("Email copied: " + text);
+        } catch (e) {
+          showToast("Email: " + text);
+        }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>
